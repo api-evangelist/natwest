@@ -110,7 +110,36 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Natwest Agentic Access](https://apis.io/agentic-access/natwest/natwest-agentic-access/)
+- [NatWest Group Agentic Access](https://apis.io/agentic-access/natwest/natwest-agentic-access/)
+
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [File](https://apis.io/schemas/natwest/natwest-file/)
+- [OBFundsConfirmationConsent1](https://apis.io/schemas/natwest/natwest-obfunds-confirmation-consent1/)
+- [OBFundsConfirmation1](https://apis.io/schemas/natwest/natwest-obfunds-confirmation1/)
+- [OBReadConsent1](https://apis.io/schemas/natwest/natwest-obread-consent1/)
+- [OBWriteDomesticConsent4](https://apis.io/schemas/natwest/natwest-obwrite-domestic-consent4/)
+- [OBWriteDomesticScheduledConsent4](https://apis.io/schemas/natwest/natwest-obwrite-domestic-scheduled-consent4/)
+- [OBWriteDomesticScheduled2](https://apis.io/schemas/natwest/natwest-obwrite-domestic-scheduled2/)
+- [OBWriteDomesticStandingOrderConsent5](https://apis.io/schemas/natwest/natwest-obwrite-domestic-standing-order-consent5/)
+- [OBWriteDomesticStandingOrder3](https://apis.io/schemas/natwest/natwest-obwrite-domestic-standing-order3/)
+- [OBWriteDomestic2](https://apis.io/schemas/natwest/natwest-obwrite-domestic2/)
+- [OBWriteFileConsent3](https://apis.io/schemas/natwest/natwest-obwrite-file-consent3/)
+- [OBWriteFile2](https://apis.io/schemas/natwest/natwest-obwrite-file2/)
+- [OBWriteInternationalConsent5](https://apis.io/schemas/natwest/natwest-obwrite-international-consent5/)
+- [OBWriteInternationalScheduledConsent5](https://apis.io/schemas/natwest/natwest-obwrite-international-scheduled-consent5/)
+- [OBWriteInternationalScheduled3](https://apis.io/schemas/natwest/natwest-obwrite-international-scheduled3/)
+- [OBWriteInternationalStandingOrderConsent6](https://apis.io/schemas/natwest/natwest-obwrite-international-standing-order-consent6/)
+- [OBWriteInternationalStandingOrder4](https://apis.io/schemas/natwest/natwest-obwrite-international-standing-order4/)
+- [OBWriteInternational3](https://apis.io/schemas/natwest/natwest-obwrite-international3/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Natwest Context](https://apis.io/jsonld/natwest/natwest-context/)
 
 #### Collections (21)
 
@@ -142,23 +171,29 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Natwest Account Transaction Overlay](https://apis.io/overlays/natwest/natwest-account-transaction-overlay/)
-- [Natwest Confirmation Of Funds Overlay](https://apis.io/overlays/natwest/natwest-confirmation-of-funds-overlay/)
-- [Natwest Payment Initiation Overlay](https://apis.io/overlays/natwest/natwest-payment-initiation-overlay/)
+- [NatWest Group Account Transaction Overlay](https://apis.io/overlays/natwest/natwest-account-transaction-overlay/)
+- [NatWest Group Confirmation Of Funds Overlay](https://apis.io/overlays/natwest/natwest-confirmation-of-funds-overlay/)
+- [NatWest Group Payment Initiation Overlay](https://apis.io/overlays/natwest/natwest-payment-initiation-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NatWest Group API Rules](https://apis.io/rules/natwest/natwest-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Natwest Authentication](https://apis.io/security/natwest/natwest-authentication/)
-- [Natwest Domain Security](https://apis.io/security/natwest/natwest-domain-security/)
-- [Natwest Vulnerability Disclosure](https://apis.io/security/natwest/natwest-vulnerability-disclosure/)
+- [NatWest Group Authentication](https://apis.io/security/natwest/natwest-authentication/)
+- [NatWest Group Domain Security](https://apis.io/security/natwest/natwest-domain-security/)
+- [NatWest Group Vulnerability Disclosure](https://apis.io/security/natwest/natwest-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Natwest Scopes](https://apis.io/scopes/natwest/natwest-scopes/)
+- [NatWest Group Scopes](https://apis.io/scopes/natwest/natwest-scopes/)
 
 ## Where to find this API
 
@@ -179,18 +214,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 44.4 |
-| Contract governance | 18.2 |
-| Operational transparency | 28.9 |
-| Developer ergonomics | 8.9 |
-| Access clarity | 0.0 |
+| Contract quality | 48.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 10.1 |
+| Access clarity | 14.9 |
 
-**Agent readiness 43.0** — agent-ready (gated down from agent-native)
+**Agent readiness 46.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,7 +235,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
@@ -213,6 +248,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 36.2** — Banking & Open Finance
 
